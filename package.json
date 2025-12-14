@@ -52,8 +52,8 @@
   "keywords": [],
   "license": "AGPL-3.0",
   "devDependencies": {
-    "electron": "22.0.0",
-    "electron-builder": "^23.6.0",
+    "electron": "39.2.7",
+    "electron-builder": "^26.0.12",
     "eslint": "^8.31.0"
   },
   "dependencies": {
@@ -66,6 +66,6 @@
     "leaflet-edgebuffer": "^1.0.6",
     "leaflet-geojson-vt": "^1.1.0",
     "node-datachannel": "^0.4.0",
-    "ws": "^8.11.0"
+    "ws": "^8.17.1"
   }
 }
